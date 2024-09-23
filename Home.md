@@ -9,6 +9,6 @@ Moving to Delphi 12
 2024.9
 update kantu2025
 
-[Kantu Doc](doc)
+[Kantu2015 Doc](doc)
 
-[Kantu看图介绍](doc_ch)
+[Kantu2025看图介绍](doc_ch)
